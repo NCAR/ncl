@@ -366,6 +366,13 @@ case    Linux:
         case    i*64:
         case    x*64:
         case    p*64:
+        case    aarch64:
+        case    arm64:
+            set model   = $mach
+            set arch    = $mach
+            set sysincs = LINUX
+            set vendor  = IBM
+            breaksw
         case    alpha:
             set model   = $mach
             set arch    = $mach
